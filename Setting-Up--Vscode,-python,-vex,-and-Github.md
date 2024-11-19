@@ -13,3 +13,14 @@ Python
 Then, create a file folder somewhere on your computer to store your stuff! the more accessible the better, I store mine on my desktop, name it appropriately ("code" or something)
 
 Then, back in vscode, go to file -> save workspace as... and save it into your newly created file! congrats you have the basics downloaded!
+
+
+
+
+INSTALLING PYTHON
+
+
+Go to this link and download the version of python that fits your operating system!
+https://www.python.org/downloads/
+
+make sure its installed and youre done!
