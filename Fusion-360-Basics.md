@@ -1,2 +1,4 @@
 This season we are planning on using CAD, specifically Fusion 360, to design our robots before physically building them. CAD is a great way of getting ideas into a 3D space and seeing how they work without taking the time to actually build the mechanisms and risk parts not lining up or having your ideas come out wrong. Fusion 360 is a relatively simple platform to use, and I have already imported all the necessary files for everyone to begin designing VEX V5 robots into our team workspace. 
 
+* ### [Downloading and Installing Fusion 360](https://github.com/Bush-Robotics/jim-highstakes/wiki/Downloading-and-Installing-Fusion-360)
+* ### [Designing Robots with Fusion 360](https://github.com/Bush-Robotics/jim-highstakes/wiki/Designing-Robots-with-Fusion-360)
