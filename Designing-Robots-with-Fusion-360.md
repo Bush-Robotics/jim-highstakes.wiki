@@ -1,0 +1,1 @@
+Once you have Fusion 360 downloaded and installed, it's time to start designing. A project should show up on your homepage titled "Robotics" 
