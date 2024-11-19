@@ -1,0 +1,1 @@
+We compete in the VEX V5 competition. Every year a new game is released and we will design and program a robot around this game in order to solve the challenges presented. We will sign up for competitions (usually in the form of tournaments) at various local high schools either through their own systems or through organizations affiliated with VEX such as Ignite. 
