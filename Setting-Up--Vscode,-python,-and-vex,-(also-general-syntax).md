@@ -47,6 +47,14 @@ motor1 = Motor(Ports.PORT1)
 change port to the one it is in!
 this works the same for all other components, rotation sensor is Rotation, controller is Controller, brain is Brain() and doesnt need a port as it IS the container
 
+
+YOU NEED DEFINED ALWAYS:
+
+controller = Controller()
+brain = Brain()
+
+
+
 Movement:
 forward and backwards
 
@@ -58,3 +66,17 @@ motor.spin(DIRECTION, VELOCITY, PERCENT)
 
 If you leave this, it will move forever, so use 
 motor.stop() when you want it to stop
+
+
+
+USER INPUT:
+
+controller.axis1.position() returns the value between -100/100 of a stick on the controller in a direction, change it to axis1,2,3,4 for different directions
+
+This is good for if statements where you want the robot to move in a direction if youre moving your stick
+
+
+
+
+
+
