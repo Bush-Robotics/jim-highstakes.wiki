@@ -1,0 +1,1 @@
+Once you have a project you'd like to upload to the GitHub repository, there are a couple of steps required to set up the systems needed. First, download and install the [GitHub CLI ](https://cli.github.com/). Then, in your VSCode terminal type `git init`
