@@ -1,1 +1,4 @@
 Hello to all programmers! This season we will mainly be using Python through the VSCode/VEX interface. Python is an easy and simple language that works well for almost all levels of coding for V5. Follow these links to learn how to download VSCode and the VEX extension, basic robot-specific syntax and methods, and how to upload your code to this GitHub repository. 
+
+* ### [Setting Up VSCode, Python, and VEX (and general robotics syntax)](https://github.com/Bush-Robotics/jim-highstakes/wiki/Setting-Up-VSCode,-Python,-and-VEX-(and-general-robotics-syntax))
+* [Committing and Pushing Code to GitHub](https://github.com/Bush-Robotics/jim-highstakes/wiki/Committing-and-Pushing-Code-to-GitHub)
